@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Bank - Login</title>
+    <style>  
+        body{background-image: url(im1.jpg);background-size: cover;}
+        .heap{margin-top: 4px; background-color: #d00b0b; position: absolute;
+            top: 0%; width:1350px; text-align: center; height: 80px; 
+            font-size: 58px; color: #ccc; border-radius:10px;}
+        body{font-family: Arial, sans-serif; background-color: #f4f4f4; display: flex;
+             justify-content: center; align-items: center;height: 770px; margin: 0;}
+        .login-container{background-color: rgb(184, 184, 193); position: absolute;
+            left: 190px; top:230px; padding: 30px; border-radius: 8px; 
+            box-shadow: 0 8px 6px rgba(0,0,0,0.2); height:360px; width: 350px; 
+            text-align: center;}
+        h1{font-size: 37px; color: #a30000; margin-bottom: 30px;}
+        input[type="text"], input[type="password"]{ 
+            width: 320px; padding: 13px; margin: 12px 0; border: 1px solid #ccc; 
+            border-radius: 4px; box-sizing: border-box; font-size: 17px;}
+        button{ background-color: #c0392b; color: white; padding: 15px 20px; 
+            border: none; cursor: pointer; width: 150px; margin-top: 25px; 
+            font-size: 20px; border-radius: 100px;}
+        button:hover{ background-color: #6b180f; }
+        #message{ color: red; margin-top: 15px; }
+    </style>
+</head>
+<body>
+<div class="heap">🩸Blood Bank And Donor Management System🩸</div>
+<div class="login-container">
+    <h1>Admin Login</h1>
+    <form id="loginForm">
+        <input type="text" id="username" placeholder="username" required>
+        <input type="password" id="password" placeholder="password" required>
+        <button type="submit">login</button>
+        <p id="message"></p>
+    </form>
+</div>
+<script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+        const message = document.getElementById('message');
+
+        if (username === "admin" && password === "1234") { 
+        
+            window.location.href = 'dashboard.html';
+        } else {
+            message.textContent = " incorrect password or username, Please try again!";
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Bank - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box"></div>
+<div class ="my"> 
+    <div id="me"> 🏦Blood Bank System🩸</div>
+    <button class="h3">Home</button>
+</div>
+    <div class="container">
+        <div class="main-buttons">
+            <button id="btn-extra">Logout</button>
+        </div>
+        <div id="options-donor" class="options-menu">
+            <button id="opt-add-donor">Donor➕</button>
+            <button id="opt-patient">Patient</button>
+            <button id="opt-view-donors">Donor List📋</button>
+            <button id="opt-blood-request">Blood Request</button>
+            <button id="opt-search-blood">🔍Search🩸</button>
+        </div>
+        <div id="modal-add-donor" class="modal">
+            <div class="modal-content">
+                <h2>Donor Register</h2>
+                <span class="close-btn" data-modal="modal-add-donor">&times;</span>
+                <form id="donor-form">
+                    <input type="text" id="name" placeholder="Name" required><br>
+                    <input type="tel" id="mobile" placeholder="Mobile no." required><br>
+                    <input type="date" id="dob" placeholder="DOB" required><br>
+                    <input type="text" id="city" placeholder="City" required><br>
+                    <input type="text" id="address" placeholder="Address" required><br>
+                    <select id="blood-group" required>
+                        <option value="">Select Blood Group</option>
+                        <option value="A+">A+</option>
+                        <option value="B+">B+</option>
+                        <option value="O+">O+</option>
+                        <option value="AB+">AB+</option>
+                        <option value="A-">A-</option>
+                        <option value="B-">B-</option>
+                        <option value="O-">O-</option>
+                        <option value="AB-">AB-</option>
+                    </select><br>
+                    <button class="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div id="modal-patient-request" class="modal">
+            <div class="modal-content">
+                <h2>Patient Blood Request</h2>
+                <span class="close-btn" data-modal="modal-patient-request">&times;</span>
+                <form id="patient-form">
+                    <input type="text" id="patient-name" placeholder="Patient Name" required><br>
+                    <input type="number" id="patient-age" placeholder="Age" required><br>
+                    <input type="tel" id="patient-mobile" placeholder="Mobile No." required><br>
+                    <input type="text" id="patient-address" placeholder="Address" required><br>
+                    <select id="patient-blood-group" required>
+                        <option value="">Select Blood Group</option>
+                        <option value="A+">A+</option>
+                        <option value="B+">B+</option>
+                        <option value="O+">O+</option>
+                        <option value="AB+">AB+</option>
+                        <option value="A-">A-</option>
+                        <option value="B-">B-</option>
+                        <option value="O-">O-</option>
+                        <option value="AB-">AB-</option>
+                    </select><br>
+                    <input type="number" id="patient-units" placeholder="Units (in ml)" required><br>
+                    <button class="submit" id="request-btn">Request</button>
+                </form>
+            </div>
+        </div>
+        <div id="modal-view-donors" class="modal">
+            <div class="modal-content">
+                <h2>Donor List</h2>
+                <span class="close-btn" data-modal="modal-view-donors">&times;</span>
+                <div id="donor-list">
+                    <p>No donors have been registered yet.</p>
+                </div>
+            </div>
+        </div>   
+        <div id="modal-blood-requests" class="modal">
+            <div class="modal-content">
+                <h2>Blood Requests</h2>
+                <span class="close-btn" data-modal="modal-blood-requests">&times;</span>
+                <div id="request-list">
+                    <p>No blood requests have been registered yet.</p>
+                </div>
+            </div>
+        </div> 
+        <div id="modal-search-blood" class="modal">
+            <div class="modal-content">
+                <h2>Search By Blood</h2>
+                <span class="close-btn" data-modal="modal-search-blood">&times;</span>
+                <select id="search-blood-select">
+                    <option value="">Select Blood Group</option>
+                    <option value="A+">A+</option>
+                    <option value="B+">B+</option>
+                    <option value="O+">O+</option>
+                    <option value="AB+">AB+</option>
+                    <option value="A-">A-</option>
+                    <option value="B-">B-</option>
+                    <option value="O-">O-</option>
+                    <option value="AB-">AB-</option>
+                </select><br>
+                <button id="search-blood-btn">🔍Search</button>
+                <div id="search-blood-results" class="search-results">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script src="script.js"></script>
